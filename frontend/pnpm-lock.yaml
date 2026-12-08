@@ -20,7 +20,7 @@ importers:
         specifier: ^2.3.2
         version: 2.3.2(vue@3.5.46(typescript@5.9.3))
       axios:
-        specifier: ^1.21.1
+        specifier: ^1.20.0
         version: 1.21.1(debug@4.4.3)
       dayjs:
         specifier: ^2.0.0-alpha.4
@@ -1131,8 +1131,8 @@ packages:
     resolution: {integrity: sha512-7Vv6asjS4gMOuILabD3l739tsaxFQmC+a7pLZm02zyvs8p977bL3zEgq3yDk5rn9B0PbYgIv++jmHcuUab4RhA==}
     engines: {node: '>=18'}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   csstype@3.2.4:
@@ -3181,7 +3181,7 @@ snapshots:
     dependencies:
       is-what: 5.5.0
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -3291,7 +3291,7 @@ snapshots:
       '@humanwhocodes/retry': 0.4.3
       '@types/estree': 1.0.8
       ajv: 6.15.0
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3
       escape-string-regexp: 4.0.0
       eslint-scope: 9.1.2
@@ -3687,7 +3687,7 @@ snapshots:
   npm-run-all2@8.0.4:
     dependencies:
       ansi-styles: 6.2.3
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       memorystream: 0.3.1
       picomatch: 4.0.7
       pidtree: 0.6.0
